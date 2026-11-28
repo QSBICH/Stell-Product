@@ -1,7 +1,7 @@
 {
     //"type": "Wall",
     "name": "大型钢钛合金墙",
-    "armor":16,
+    "armor":22,
     "description": "利用钻石制作的墙",
     "details": "具有极高的强度",
     "health": 10000,

@@ -1,6 +1,7 @@
 {
     "type": "GenericCrafter",
     "name": "沙子分离厂",
+    "armor": 6,
     "description": "从沙子水中分离出沙子，原来的水由于品质太差会进行自动处理",
     "details": "沙子分离厂",
     "itemCapacity": 10,

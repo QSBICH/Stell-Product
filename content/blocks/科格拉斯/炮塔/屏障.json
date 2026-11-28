@@ -2,6 +2,7 @@
     "type": "ItemTurret",
     "name": "屏障",
     "health": 2050,
+    "armor": 22,
     "size": 2,
     "reload": 30,
     "range": 240,
@@ -31,14 +32,14 @@
     },
     "xRand": 1,
     "ammoUseEffect": "casing2Double",
-    "inaccuracy": 1,
+    "inaccuracy": 8,
     "rotateSpeed": 12,
     "shake": 1,
     "ammoTypes": {
         "原版拓展-金刚石": {
             "speed": 5,
             "buildingDamageMultiplier": 0,
-            "damage": 75,
+            "damage": 50,
             "lifetime": 48,
             "width": 6,
             "height": 8,
@@ -48,7 +49,7 @@
         "原版拓展-钻石": {
             "speed": 6,
             "buildingDamageMultiplier": 0.1,
-            "damage": 180,
+            "damage": 125,
             "lifetime": 44,
             "rangeChange":8,
             "width": 6,

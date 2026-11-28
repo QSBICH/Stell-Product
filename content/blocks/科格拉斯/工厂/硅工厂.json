@@ -1,6 +1,7 @@
 {
     "type": "GenericCrafter",
     "name": "硅工厂",
+    "armor": 6,
     "description": "使用煤炭和沙子进行合成",
     "details": "硅工厂",
     "itemCapacity": 10,

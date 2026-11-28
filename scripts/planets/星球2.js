@@ -58,7 +58,7 @@ sS.planetGrid(维克托, 3);//行星网格数量10*3^n+2
 维克托.clearSectorOnLose = true;//在死亡后重置区块
 维克托.allowLaunchLoadout = false;//是否允许带资源发射核心
 维克托.startSector = 0;//星球初始区块
-维克托.orbitRadius = 45;//星球轨道半径
+维克托.orbitRadius = 55;//星球轨道半径
 维克托.tidalLock = false//星球潮汐锁定
 维克托.iconColor = Color.valueOf("#363636");//图标颜色
 维克托.rotateTime = 600;//星球自转一周的时间

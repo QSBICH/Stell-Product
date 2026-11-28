@@ -1,10 +1,11 @@
 {
     "name": "钢钛合金冶炼厂",
+     "armor": 24,
     "description": "混合大量材料进行加工，得到强力材料",
     "details": "加工的材料有点贵",
     "itemCapacity": 24,
     "liquidCapacity": 90,
-    "health": 1220,
+    "health": 1240,
     "size": 4,
     "hasPower": true,
     "hasLiquids": true,

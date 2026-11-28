@@ -1,7 +1,7 @@
 {
     "name": "战线基地",
     "description": "装备了更多的装甲，能携带更多的物资",
-    "armor":20,
+    "armor":15,
     "requirements": [
         "原版拓展-钢铁/800",
         "原版拓展-红宝石/600",
@@ -10,7 +10,6 @@
     ], 
     "unitType": "原版拓展-报告者",
     "alwaysUnlocked": false,
-    "armor": 28,
     "health": 2000,
     "itemCapacity": 3600,
     "size": 4,

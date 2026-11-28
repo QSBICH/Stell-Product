@@ -4,13 +4,14 @@
 	"description": "采取地下的石油。",
 	"size":3,
 	"consumes": {
-		"power": 4.5,
+		"power": 4,
 		"items": [
 			"原版拓展-沙子/2"
 		],
 		"liquid": "water/0.025"
 	},
-		"hasPower": false,
+		"hasPower": true,
+                                  "hasItems": true
 		"hasLiquid":true,
 	"health":400,
 	"pumpAmount":0.5,//每帧泵量
@@ -20,8 +21,10 @@
 	"attribute":"石油",//地形加成
 	"liquidCapacity":50,
 	"requirements": [
-            "原版拓展-钢铁/150",
-            "原版拓展-零件/100"
+            "钢铁/150",
+            "红宝石/100",
+            "零件/100",
+            "钻石/20"
         ],
 	"category": "production",
 	"research": {

@@ -1,5 +1,6 @@
 {
     "type": "GenericCrafter",
+    "armor": 14,
     "name": "大型钢铁冶炼厂",
     "description": "做大做强",
     "details": "高效率",

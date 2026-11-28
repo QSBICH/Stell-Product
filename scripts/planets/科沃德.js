@@ -14,7 +14,7 @@ const 科沃德 = new JavaAdapter(Planet, {
         ));
         this.super$load();
     }
-}, "科沃德", null, 10);                // 名称, 父级(null=恒星), 大小(10倍赛普罗)
+}, "科沃德", null, 12);                // 名称, 父级(null=恒星), 大小(10倍赛普罗)
 
 // =====残日·垂死挣扎=====
 科沃德.bloom = true;                    // 发光效果

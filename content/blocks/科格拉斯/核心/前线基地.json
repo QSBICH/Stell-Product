@@ -1,6 +1,6 @@
 {
 	"name":"前线基地",
-	"armor":5,
+	"armor":10,
 	"description": "装备装甲，为了适应新星球的时候，不能携带大量物资",
 	"requirements": [
 		"原版拓展-铁矿/800",

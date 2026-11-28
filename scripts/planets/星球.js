@@ -69,7 +69,7 @@ sS.planetGrid(科格拉斯, 3);//行星网格数量10*3^n+2
 科格拉斯.clearSectorOnLose = false;//不知道什么玩意,关了吧
 科格拉斯.allowLaunchLoadout = true;//允许带资源发射核心
 科格拉斯.startSector = 83;//我以前写的没改，这里写你第一个区块的区块ID，否则会报错
-科格拉斯.orbitRadius = 100;//星球轨道半径
+科格拉斯.orbitRadius = 120;//星球轨道半径
 科格拉斯.tidalLock = false//星球潮汐锁定
 科格拉斯.iconColor = Color.valueOf("#228B22");//图标颜色
 科格拉斯.rotateTime = 476;//星球自转一周的时间

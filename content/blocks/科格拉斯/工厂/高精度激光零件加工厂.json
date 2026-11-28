@@ -1,5 +1,6 @@
 {
     "type": "GenericCrafter",
+    "armor": 16,
     "name": "高精度零件加工厂",
     "description": "仪器拥有极高的精度进行生产零件，使用激光进行了切割技术",
     "details": "高精度零件厂",

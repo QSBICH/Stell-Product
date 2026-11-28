@@ -4,7 +4,7 @@
     "description": "拥有一定的蓄电能力",
     "details": "可以蓄电",
     "size": 1,
-    "health": 110,
+    "health": 160,
     "requirements": [
         "原版拓展-锂/20"
     ],

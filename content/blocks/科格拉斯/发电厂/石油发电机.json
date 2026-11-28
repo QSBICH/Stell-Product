@@ -1,15 +1,15 @@
 {
     "type": "ConsumeGenerator",
     "name": "石油发电机",
-    "description": "利用石油转动引擎发电。",
-    "details": "利用石油发电",
+    "armor": 26,
+    "description": "利用石油燃料驱动引擎运转，将燃烧释放的热能转化为机械能，再通过发电装置转换为电能，实现以石油为能源的发电方式。",
+    "details": "利用石油发电，是指以石油或其精炼产品（如柴油、重油等）为燃料，通过内燃机、燃气轮机等动力设备驱动发电机运转，将燃料燃烧产生的热能最终转化为电能的过程。该方式具有启动快、调节灵活、适合分布式或应急供电等特点。",
     "size": 3,
-    "armor": 5,
-    "health": 660,
+    "health": 780,
     "hasLiquids": true,
     "hasItems": true,
     "itemDuration": 60,
-    "powerProduction": 7.5,
+    "powerProduction": 12.5,
     "itemCapacity": 10,
     "generateEffect": "pulverizeMedium",
     "consumes": {
@@ -21,42 +21,43 @@
         ]
     },
     "requirements": [
-        "原版拓展-零件/50",
-        "原版拓展-硅/20"
+        "零件/50",
+        "钢铁/30",
+        "硅/20"
     ],
     "drawer": {
         "type": "DrawMulti",
         "drawers": [
-        "DrawDefault",
-			{
-				"type":"DrawDefault"
-			},
+            "DrawDefault",
             {
-				"type": "DrawRegion",
-				"suffix": "-转",
-				"spinSprite": true,
-				"rotateSpeed": 3
-			},
-			{
-				"type": "DrawRegion",
-				"suffix": "-小顶",
-			},
-			{
-				"type": "DrawRegion",
-				"suffix": "-顶",
-			},
-		]
-	}
+                "type": "DrawDefault"
+            },
+            {
+                "type": "DrawRegion",
+                "suffix": "-转",
+                "spinSprite": true,
+                "rotateSpeed": 3
+            },
+            {
+                "type": "DrawRegion",
+                "suffix": "-小顶"
+            },
+            {
+                "type": "DrawRegion",
+                "suffix": "-顶"
+            }
+        ]
+    },
     "ambientSound": "转动",
     "ambientSoundVolume": 0.5,
     "category": "power",
-     "research": {
-    "parent": "原版拓展-氧气燃烧室"
-    "objectives": [
-			{
-				"type": "SectorComplete",
-				"preset": "石油钻井平台"
-			},
-		],
-	}
+    "research": {
+        "parent": "原版拓展-氧气燃烧室",
+        "objectives": [
+            {
+                "type": "SectorComplete",
+                "preset": "石油钻井平台"
+            }
+        ]
+    }
 }

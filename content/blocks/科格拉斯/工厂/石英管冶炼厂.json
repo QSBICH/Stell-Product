@@ -1,8 +1,9 @@
 {
     "type": "GenericCrafter",
     "name": "晶体管冶炼厂",
-    "description": "把石英精细的提取出来，不能有一点意外",
-    "details": "精度之高，一眼能吓死",
+    "armor": 6,
+    "description": "把石英提炼后得到的物体，是计算机需要的半导体原材料之一"
+    "details": "需要的精度极高，纯度大约是99.99999999999才能做成半导体",
     "itemCapacity": 10,
     "liquidCapacity": 20,
     "health": 600,

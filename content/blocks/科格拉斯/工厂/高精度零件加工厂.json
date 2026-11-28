@@ -1,6 +1,7 @@
 {
     "type": "GenericCrafter",
     "name": "高精度零件加工厂",
+    "armor": 8,
     "description": "仪器拥有极高的精度进行生产零件",
     "details": "高精度零件厂",
     "itemCapacity": 10,

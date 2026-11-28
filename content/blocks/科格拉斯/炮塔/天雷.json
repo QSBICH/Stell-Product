@@ -2,7 +2,7 @@
     "type": "PowerTurret",
     "name": "触电",
     "health": 600,
-    "armor": 3,
+    "armor": 8,
     "reload": 32,
     "shootCone": 360,
     "rotateSpeed": 60,

@@ -1,5 +1,6 @@
 {
     "name":"金矿商店",
+    "armor": 32,
     //"type":"GenericCrafter",
     "drawer":{
         "type":"DrawMulti",

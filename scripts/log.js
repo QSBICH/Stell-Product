@@ -3,8 +3,8 @@
 // 支持单个加载 (loadContent) 和批量加载 (loadContents)
 // ============================================
 
-var writer = Core.settings.getDataDirectory().child("科格拉斯.md").writer(false);//true就是续写 false为覆盖
-writer.write("_#科格拉斯日志#_\n")
+var writer = Core.settings.getDataDirectory().child("钢铁工业JS加载日志.txt").writer(false);//true就是续写 false为覆盖
+writer.write("_#钢铁工业JS加载日志#_\n")
 writer.flush();
 
 var startTime = Date.now();

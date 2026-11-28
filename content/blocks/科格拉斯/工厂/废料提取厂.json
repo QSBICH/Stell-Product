@@ -1,5 +1,6 @@
 {
     "type": "GenericCrafter",
+    "armor": 6,
     "name": "废料提取厂",
     "description": "从废料中提取金刚石",
     "details": "废料提取纯厂",

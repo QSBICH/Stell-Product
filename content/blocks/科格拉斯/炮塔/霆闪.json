@@ -1,10 +1,11 @@
 {
     "type": "ItemTurret",
     "name": "霆闪",
+    "armor": 20,
     "health": 1440,
     "size": 2,
     "maxAmmo": 20,
-    "reload": 12.8,
+    "reload": 12,
     "range": 192,
     "ammoPerShot": 2,
     "consumes": {
@@ -25,15 +26,15 @@
     },
     "xRand": 1,
     "ammoUseEffect": "casing2Double",
-    "inaccuracy": 1,
+    "inaccuracy": 6,
     "rotateSpeed": 12,
     "shake": 1,
     "ammoTypes": {
         "原版拓展-钢钛合金": {
     "speed": 5,
     "type": "MissileBulletType",
-    "damage": 60,
-    "lifetime": 40,
+    "damage": 80,
+    "lifetime": 46,
     "width": 10,
     "height": 16,
     "ammoMultiplier": 4,
@@ -42,9 +43,9 @@
     "homingRange": 80,
     "homingPower": 0.15,
     "lightningColor": "AB99D3FF",
-    "lightningDamage": 55,
+    "lightningDamage": 120,
     "lightning": 8,
-    "lightningLength": 20,
+    "lightningLength": 24,
     "splashDamageRadius":40,
 	"splashDamage":60,
     }

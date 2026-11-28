@@ -17,15 +17,10 @@ const 沉睡 = extend(UnitType, "沉睡", {});
         this.super$update();
     },
 
-    damage(X) {
-        特效.at(this.x, this.y);
-
-        if (X > 1) {
-            X = 15;
-        }
-
-        this.super$damage(X);
-    },
+    damage(X){
+    特效.at(this.x,this.y);
+    this.super$damage(15);
+},
 
     classId() {
         return 150;

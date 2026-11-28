@@ -1,5 +1,6 @@
 {
     "name":"多功能冶炼厂",
+    "armor": 22,
     //"type":"GenericCrafter",
     "drawer":{
         "type":"DrawMulti",

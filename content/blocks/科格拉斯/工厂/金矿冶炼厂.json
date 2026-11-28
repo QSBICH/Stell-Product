@@ -1,6 +1,7 @@
 {
     "type": "GenericCrafter",
     "name": "金矿冶炼厂",
+    "armor": 6,
     "description": "将粗金进行提纯，同时需要氧气进行降温",
     "details": "金矿提纯厂",
     "itemCapacity": 10,

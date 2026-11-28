@@ -57,7 +57,7 @@ sS.planetGrid(泰力特, 3);//行星网格数量10*3^n+2
 泰力特.clearSectorOnLose = true;//在死亡后重置区块
 泰力特.allowLaunchLoadout = false;//是否允许带资源发射核心
 泰力特.startSector = 0;//星球初始区块
-泰力特.orbitRadius = 17.5;//星球轨道半径
+泰力特.orbitRadius = 22.5;//星球轨道半径
 泰力特.tidalLock = true//星球潮汐锁定
 泰力特.iconColor = Color.valueOf("#363636");//图标颜色
 泰力特.rotateTime = 238;//星球自转一周的时间

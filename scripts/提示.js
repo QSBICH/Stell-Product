@@ -67,7 +67,7 @@ Events.on(EventType.ClientLoadEvent, cons(e => {
             "候木已成舟,不方便更改内部\n" +
             "名称,所以更改了显示名称\n\n" +
             "[red]本版本为BETA版本，作者没有足够的时间进行测试,铀BUG欢迎反馈\n\n\n" +
-            "[gold]mod已在github公开了:https://github.com/QSBICH/Stell-Product\n\n\n" +
+            "[gold]mod上传了GITHUB:https://github.com/QSBICH/Stell-Product，如果喜欢请点个star\n\n\n" +
             titleRand
         );
 
@@ -114,7 +114,8 @@ Events.on(EventType.ClientLoadEvent, cons(e => {
             table.add(
                 "--------------------\n" +
                 "[yellow]沉默是金:深度游玩了护卫并提出不足(●—●)\n" +
-                "C-beverage:投稿了部分贴图\n" +
+                "[yellow]C-beverage:投稿了部分贴图\n" +
+                "[yellow]不会玩电脑:点出了很多BUG\n" +
                 "[gold]--------------------\n" +
                 "[yellow]剧情人物:我方(sharder)\n" +
                 "[red]敌方（crux）\n" +

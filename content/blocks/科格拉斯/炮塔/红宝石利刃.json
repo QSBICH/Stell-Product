@@ -2,6 +2,7 @@
     "type": "ItemTurret",
     "name": "利刃",
     "health": 1280,
+    "armor": 20,
     "size": 2,
     "reload": 28,
     "range": 200,
@@ -31,13 +32,13 @@
     },
     "xRand": 1,
     "ammoUseEffect": "casing2Double",
-    "inaccuracy": 1,
+    "inaccuracy": 10,
     "rotateSpeed": 12,
     "shake": 1,
     "ammoTypes": {
         "原版拓展-铁矿": {
             "speed": 5,
-            "damage": 50,
+            "damage": 30,
             "buildingDamageMultiplier": 0,
             "lifetime": 39,
             "width": 6,
@@ -47,7 +48,7 @@
         },
         "原版拓展-钢铁": {
             "speed": 5,
-            "damage": 125,
+            "damage": 75,
             "buildingDamageMultiplier": 0.1,
             "rangeChange":4,
             "lifetime": 42,

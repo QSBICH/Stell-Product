@@ -1,5 +1,6 @@
 {
     "name": "硬盘拷贝中心",
+    "armor": 14,
     "description": "看我超级ctrl c ctrl v",
     "details": "复制粘贴",
     "itemCapacity": 10,

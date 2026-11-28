@@ -27,5 +27,10 @@
         
     ],
     "category": "production",
-    "research": "原版拓展-钢铁钻头"
+    "research": {
+        "parent": "战线基地",
+        "objectives": [
+            "原版拓展-激光技术"
+        ]
+    }
 }

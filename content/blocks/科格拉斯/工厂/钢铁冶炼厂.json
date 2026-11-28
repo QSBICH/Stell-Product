@@ -1,5 +1,6 @@
 {
     "type": "GenericCrafter",
+    "armor": 5,
     "name": "钢铁冶炼厂",
     "description": "将铁矿原矿进行提纯，同时需要氧气进行降温",
     "details": "钢铁冶炼厂",

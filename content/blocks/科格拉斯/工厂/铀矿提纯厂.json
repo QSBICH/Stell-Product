@@ -1,6 +1,7 @@
 {
     //"type": "GenericCrafter",
     "name": "铀矿提纯厂",
+    "armor": 28,
     "description": "将铀矿原矿进行提纯，可以自由选择纯度",
     "details": "铀矿提纯厂",
     "itemCapacity": 60,

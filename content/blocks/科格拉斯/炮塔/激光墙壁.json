@@ -30,9 +30,9 @@
     },
     "shootType": {
         "type": "LightningBulletType",
-        "damage": 20,
+        "damage": 30,
         "buildingDamageMultiplier": 0.375,
-        "lightningLength": 10,
+        "lightningLength": 12,
         "lightningLengthRand": 1,
         "ammoMultiplier": 1
     },

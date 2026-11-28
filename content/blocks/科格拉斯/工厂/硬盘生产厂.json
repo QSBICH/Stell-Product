@@ -1,8 +1,9 @@
 {
     "type": "GenericCrafter",
+    "armor": 14,
     "name": "硬盘生产厂",
-    "description": "组合硬盘",
-    "details": "存一些...比较♂的东西!",
+    "description": "先制造盘片（铝合金或玻璃基板抛光后镀磁层），再加工磁头与主轴电机等精密部件。随后在超净环境中装配，完成磁头与盘片的精密对准、密封和电路连接。最后经格式化、性能测试和可靠性检验后出厂。",
+    "details": "啊是的，这么精妙的东西一个工厂就能搞定",
     "itemCapacity": 10,
     "liquidCapacity": 20,
     "health": 600,

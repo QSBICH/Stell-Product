@@ -118,7 +118,7 @@ const secondsInDay = Math.floor((now.getTime() - startOfDay) / 1000);
 // 编号格式：S-P-年份-今年秒数/今天秒数
 const id = "S-P-" + year + "-" + secondsInYear + "/" + secondsInDay;
 
-ln.thislog(1, "科格拉斯的js已全部加载");
+ln.thislog(1, "钢铁工业的js已全部加载");
 ln.thislog(0, "报错了吗?还是...AWA");
 ln.thislog(0, "此次mod测试唯一性编号:" + id);
-ln.thislog(1, "========== 科格拉斯模组加载完成 ==========");
+ln.thislog(1, "========== 钢铁工业JS加载完成 ==========");

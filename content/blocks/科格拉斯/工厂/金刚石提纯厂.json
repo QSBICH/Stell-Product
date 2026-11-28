@@ -1,5 +1,6 @@
 {
     "type": "GenericCrafter",
+    "armor": 8,
     "name": "金刚石提纯厂",
     "description": "将金刚石原矿进行提纯，同时需要氧气进行降温",
     "details": "金刚石提纯厂",

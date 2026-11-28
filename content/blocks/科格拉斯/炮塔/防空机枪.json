@@ -1,5 +1,6 @@
 {
 	"name": "防空机枪",
+                 "armor": 12,
 	"description": "射速快，是低射程炮台的最佳拍档",
 	"details":"太快了!!!"
 	"health": 700,

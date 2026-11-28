@@ -1,5 +1,6 @@
 {
     "type": "GenericCrafter",
+    "armor": 14,
     "name": "大型硅工厂",
     "description": "使用煤炭和沙子进行混合",
     "details": "高效率硅工厂",

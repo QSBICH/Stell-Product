@@ -1,6 +1,6 @@
 {
     "name": "清剿",
-    "armor": 25,
+    "armor": 35,
     "health": 10000,
     "speed": 0.8,
     "hitSize":12,//碰撞箱
@@ -63,9 +63,9 @@
             "shootSound": "shootArtillery",
             "buildingDamageMultiplier": 1.5,
             "bullet": {
-                "damage": 100,
                 "splashDamageRadius": 35,
-                "splashDamage": 80,
+                "splashDamage": 100,
+               "blockArmorMultiplier": 0.5,
                 "homingDelay": 40,
                 "status": "blasted",
                 "hitEffect": "flakExplosionBig",

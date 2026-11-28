@@ -1,6 +1,7 @@
 {
     "type": "GenericCrafter",
     "name": "沙砾分离机",
+    "armor": 6,
     "description": "从沙砾中分离出沙子",
     "details": "沙砾分离机",
     "itemCapacity": 10,

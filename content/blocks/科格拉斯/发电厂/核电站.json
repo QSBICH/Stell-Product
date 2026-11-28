@@ -1,6 +1,7 @@
 {
     "name": "核电站",
-    "description": "利用辐射物散发的能量发电。",
+   "armor": 36,
+    "description": "在里面进行一次可以控制的核聚变",
     "details":"注意安全",
     "size":5,
     "armor":10,
@@ -9,7 +10,7 @@
     "hasItems": true,
     "itemDuration":60,
     //发电时间
-    "powerProduction":30,
+    "powerProduction":35,
     //发电量
     "itemCapacity":50,
     //物品容量

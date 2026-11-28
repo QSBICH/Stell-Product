@@ -45,7 +45,6 @@
 			"ejectEffect": "casing1",
 			"bullet": {
 				"type": "MissileBulletType",
-				"damage": 30,
 				"splashDamageRadius": 36,
 				"splashDamage": 30,
 				"homingDelay": 20,

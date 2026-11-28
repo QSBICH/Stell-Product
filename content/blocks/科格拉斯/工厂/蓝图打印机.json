@@ -1,5 +1,6 @@
 {
     "type": "GenericCrafter",
+    "armor": 6,
     "name": "蓝图打印机",
     "description": "打印机器人蓝图",
     "details": "打印机器人蓝图",

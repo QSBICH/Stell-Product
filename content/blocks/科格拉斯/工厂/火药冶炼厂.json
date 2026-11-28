@@ -1,6 +1,7 @@
 {
     //"type": "GenericCrafter",
     "name": "火药冶炼厂",
+    "armor": 6,
     "description": "进行火药的冶炼，为防止辐射内部有一层辐射保护层",
     "details": "进行对火药的冶炼",
     "itemCapacity": 60,

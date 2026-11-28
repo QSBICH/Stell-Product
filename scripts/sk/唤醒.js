@@ -14,8 +14,7 @@ const 唤醒=extend(UnitType,"唤醒",{});
     update(){
         this.super$update();
         this.n+=1;
-        if(this.n>=1800){
-            this.apply(状态.奇袭,900);//60 = 1s 上面的1.8k根据帧率算的，其实就是1.8k帧率，60fps就是30s，我一般运行到200-300fps10秒不到((())) 状态.奇袭可以看出 引用的文件给的名字.效果名（前提是引用的文件内部有
+        if(this.n>=1800){//60 = 1s 上面的1.8k根据帧率算的，其实就是1.8k帧率，60fps就是30s，我一般运行到200-300fps10秒不到((())) 状态.奇袭可以看出 引用的文件给的名字.效果名（前提是引用的文件内部有
             特效.at(this.x,this.y);
             this.heal(this.maxHealth*0.1);//百分比回血，这个兵330就是33点
             this.n=0;//这些执行完就回到0进行重新蓄力
@@ -28,14 +27,6 @@ const 唤醒=extend(UnitType,"唤醒",{});
         this.super$damage(X)
     },//看沉睡
 
-    displayBars(unit,bars){
-        this.super$displayBars(unit,bars);
-        bars.add(()=>new Bar(
-            ()=>"能量条",
-            ()=>Color.valueOf("FF9900"),
-            ()=>unit.n/1800
-        ));//不知道为啥没用，看个乐呵吧
-    },
     classId(){
         return 152;//存档ID 看沉睡
     },

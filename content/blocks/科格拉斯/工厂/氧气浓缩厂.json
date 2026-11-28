@@ -1,6 +1,7 @@
 {
 	"type": "GenericCrafter",
     "name": "氧气浓缩厂",
+     "armor": 6,
     "description": "将氧气浓缩成液体，科格拉斯的平均温度不低于50℃，不需要矿渣等提温",
     "details": "要妥善保管，氧气能很高效的助燃",
 	"health": 360,
