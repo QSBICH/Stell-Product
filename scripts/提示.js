@@ -43,7 +43,7 @@ Events.on(EventType.ClientLoadEvent, cons(e => {
         titleRand = titles[titleRandVar];
         ln.thislog(1, titleRandVar + "号随机标题:" + titleRand);
         table.add(
-            "[red]钢铁工业[beta]2.4\n\n关于本mod\n" +
+            "[red]钢铁工业[beta]2.5v4\n\n关于本mod\n" +
             "[red]mod还在制作期,还会有很多问题\n" +
             "可以跟作者反馈,[green]\n\n\n" +
             "[gold]由于未知原因带资源默认\n" +

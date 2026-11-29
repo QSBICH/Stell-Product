@@ -14,7 +14,6 @@
 	//移速
 	"health":300,
 	"lowAltitude":true,
-	"armor":1,
 	"legStraightness": 0.3,//腿部伸直程度
 	"stepShake": 0,//迈步时的屏幕震动幅度
 	"legCount": 6,//腿部数量
@@ -34,26 +33,6 @@
 	"hovering": true,//悬浮状态开关
 	"legPhysicsLayer": false,//腿部物理层开关
 	"shadowElevation": 0.1,//单位阴影的高度
-		"abilities": [
-		{
-			"type": "StatusFieldAbility",
-			"duration": 60,
-			"reload": 600,
-			"range": 8,
-			"applyEffect": "none",
-			"activeEffect": {
-				"type": "WaveEffect",
-				"lifetime": 1,
-				"sizeFrom": 8,
-				"sizeTo": 40,
-				"strokeFrom": 2,
-				"strokeTo": 0,
-				"colorFrom": "FFFFFF",
-				"colorTo": "FFFFFF"
-			},
-			"effect": "原版拓展-恢复"
-		}
-	],
 	"weapons":[
 		{
 			"x":0

@@ -68,7 +68,7 @@ sS.planetGrid(迪钠德, 3);//行星网格数量10*3^n+2
 迪钠德.clearSectorOnLose = false;//不知道什么玩意,关了吧
 迪钠德.allowLaunchLoadout = true;//允许带资源发射核心
 迪钠德.startSector = 83;//我以前写的没改，这里写你第一个区块的区块ID，否则会报错
-迪钠德.orbitRadius = 70;//星球轨道半径
+迪钠德.orbitRadius = 80;//星球轨道半径
 迪钠德.tidalLock = false//星球潮汐锁定
 迪钠德.iconColor = Color.valueOf("#d62323");//图标颜色
 迪钠德.rotateTime = 60;//星球自转一周的时间

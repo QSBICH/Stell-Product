@@ -48,5 +48,3 @@ newUnit("报告者", LegsUnit);
 newUnit("勘探者", LegsUnit);
 newUnit("爬行勘探器", LegsUnit);
 newUnit("漂流", UnitWaterMove);
-newUnit("兵蚁", LegsUnit);
-newUnit("蚁后", LegsUnit);

@@ -13,10 +13,14 @@ const 马蜂窝 = extend(Wall, "马蜂窝", {});
         }
     },
     handleDamage(X){
-        // 每次受击生成1只星辉
-        UnitTypes.flare.spawn(this.team, this.x, this.y);
-        return X;
-    },
+    // 每次受击生成1只星辉
+    UnitTypes.flare.spawn(this.team, this.x, this.y);
+    if (X > 600) {
+        return 599;
+    } else {
+        return X * 0.5;
+    }
+},
     onDestroyed(){
         // 死亡时生成3只星辉
         for(var i = 0; i < 3; i++){
