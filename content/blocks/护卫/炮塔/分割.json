@@ -5,14 +5,14 @@
     "size": 3,
     "reload": 40,
     "range": 160,
-    "pierc": true,
+    "pierce": true,
     "ammoPerShot": 2,
     "shootSound": "shootBreach",
     "hasLiquids": false,
     "shoot": {
         "shots": 1,
         "shotDelay": 3,
-        "type": "ShootAlternate", 
+        "type": "ShootAlternate",
         "barrels": 1,
         "spread": 0
     },
@@ -22,7 +22,7 @@
     "rotateSpeed": 4,
     "shake": 1,
     "ammoTypes": {
-                "原版拓展-铝土矿": {
+        "铝土矿": {
             "type": "ShrapnelBulletType",
             "length": 200,
             "width": 8,
@@ -56,7 +56,7 @@
                 }
             ]
         },
-                    "原版拓展-铝矿": {
+        "铝矿": {
             "type": "ShrapnelBulletType",
             "length": 220,
             "width": 17,
@@ -89,15 +89,17 @@
                     "toColor": "C0C0C0FF"
                 }
             ]
-        },
-    }
-    "researchCostMultiplier": 0.5,
+        }
+    },
     "requirements": [
         {
-            "item": "原版拓展-铝土矿", 
+            "item": "铝土矿",
             "amount": 35
-        },
+        }
     ],
     "category": "turret",
-    "research": "原版拓展-铝钻头"
+    "parent": "铝钻头",
+    "researchRequirements": [
+        "铝土矿/50"
+    ]
 }

@@ -1,7 +1,7 @@
 {
     "name": "死命",
     "flying":true
-	"details": "无条件服从\n特殊技能:处决血量低于25%的兵种",
+	"details": "无条件服从\n特殊技能:处决血量低于3%的兵种",
 	"speed": 3,
 	"health": 200,
                  "armor": 1,

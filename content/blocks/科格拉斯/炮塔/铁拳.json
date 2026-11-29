@@ -1,6 +1,7 @@
 {
     "type": "ItemTurret",
     "name": "铁拳",
+    "rotateSpeed": 10.
     "health": 620,
     "maxAmmo": 10,
     "armor": 8,
@@ -19,7 +20,6 @@
     "xRand": 1,
     "ammoUseEffect": "casing2Double",
     "inaccuracy": 12,
-    "rotateSpeed": 12,
     "shake": 1,
     "drawer": {
 		"type": "DrawTurret",
@@ -49,7 +49,7 @@
 		]
 	}
     "ammoTypes": {
-        "原版拓展-铁矿": {
+        "铁矿": {
             "speed": 5,
             "damage": 20,
             "lifetime": 90,
@@ -58,6 +58,16 @@
             "height": 8,
             "ammoMultiplier": 1,
             "shootEffect": "shootSmall"
+        },
+      "钢铁": {
+            "speed": 5,
+            "damage": 50,
+            "lifetime": 92,
+            "width": 6,
+            "height": 8,
+            "buildingDamageMultiplier": 0.1,
+            "ammoMultiplier": 1,
+            "shootEffect": "shootBig"
         }
     },
     "researchCostMultiplier": 0.5,

@@ -13,7 +13,7 @@ const lib = require("base/lib");
 const {前线基地} = require("blocks/核心");
 const {科沃德} = require("planets/科沃德");
 const {战线基地} = require("blocks/二代核心");
-const {细胞培养皿} = require("特定/工厂");
+const {细胞培养皿} = require("特定/钻头");
 
 const 科格拉斯 = new JavaAdapter(Planet, {
     load() {

@@ -1,5 +1,6 @@
 {
     "type": "ItemTurret",
+    "rotateSpeed": 3,
     "armor": 30,
     "name": "毁灭",
     "health": 3750,
@@ -10,7 +11,7 @@
     "shootSound": "shootSpectre",
     "ammoPerShot": 2,
     "hasLiquids": false,
-      "drawer": {
+     "drawer": {
     "type": "DrawTurret",
     "parts": [
         {
@@ -34,11 +35,10 @@
     "xRand": 1,
     "ammoUseEffect": "casing2Double",
     "inaccuracy": 2,
-    "rotateSpeed": 12,
     "shake": 1,
     "ammoTypes": {
         "原版拓展-铁矿": {
-            "speed": 8,
+            "speed": 8.1,
             "damage": 100,
             "lifetime": 66,
             "width": 14,
@@ -48,7 +48,7 @@
             "shootEffect": "shootBig"
         },
         "原版拓展-金刚石": {
-            "speed": 8,
+            "speed": 8.1,
             "damage": 120,
             "lifetime": 67,
             "width": 14,
@@ -58,7 +58,7 @@
             "shootEffect": "shootBig"
         },
         "原版拓展-钢铁": {
-            "speed": 8,
+            "speed": 8.1,
             "damage": 200,
             "lifetime": 70,
             "width": 14,
@@ -68,7 +68,7 @@
             "shootEffect": "shootBig"
         },
         "原版拓展-钻石": {
-            "speed": 8,
+            "speed": 8.1,
             "damage": 360,
             "lifetime": 72,
             "width": 14,

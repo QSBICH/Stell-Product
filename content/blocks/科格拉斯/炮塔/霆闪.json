@@ -1,5 +1,6 @@
 {
     "type": "ItemTurret",
+    "rotateSpeed": 7,
     "name": "霆闪",
     "armor": 20,
     "health": 1440,
@@ -27,7 +28,6 @@
     "xRand": 1,
     "ammoUseEffect": "casing2Double",
     "inaccuracy": 6,
-    "rotateSpeed": 12,
     "shake": 1,
     "ammoTypes": {
         "原版拓展-钢钛合金": {

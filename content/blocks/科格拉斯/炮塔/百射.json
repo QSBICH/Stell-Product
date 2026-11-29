@@ -1,5 +1,6 @@
 {
-  "type": "ItemTurret",
+ "type": "ItemTurret",
+ "rotateSpeed": 2,
   "name": "断川",
   "category": "turret",
   "size": 3,

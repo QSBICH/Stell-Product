@@ -147,11 +147,5 @@
 			"hitEffect": "flakExplosionBig",
 			"despawnEffect": "hitBulletColor"
 		}
-	},
-	"requirements": [
-		"钻石/200",
-                                  "钢铁/150",
-		"零件/100",
-		"硅/75"
-	],
+	}
 }

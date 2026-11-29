@@ -16,9 +16,7 @@
         ]
     },
     "itemCapacity":70,
-    "hasLiquids":false,
     "hasItems":true,
-    "hasPower": false,
     "health":12000,
     "description":"很全能",
     "details":"全能",

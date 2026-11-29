@@ -1,6 +1,7 @@
 {
     "type": "ItemTurret",
     "armor": 22,
+    "rotateSpeed": 5,
     "name": "切割",
     "reload": 40,
     "range": 150,
@@ -19,7 +20,6 @@
         "红宝石/60",
         "零件/20"
     ],
-    "rotateSpeed": 16,
     "ammoTypes": {
         "原版拓展-钢铁": {
             "type": "ShrapnelBulletType",

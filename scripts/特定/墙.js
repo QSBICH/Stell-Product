@@ -39,16 +39,12 @@ const 大钢钛合金墙 = extend(Wall, "大钢钛合金墙", {});
     handleDamage(X){
         // 在被攻击时原地产生特效
         特效.at(this.x, this.y);
-        
-        // 用 if 语句进行伤害判定（只需要 复制就能添加判断逻辑）
         if (X < 50) {
-            return X * 0.9;  // 减免10%
-        } else if (X >= 50 && X < 200) {
-            return X * 0.85;  // 减免15%
-        } else if (X >= 200) {
-            return X * 0.8;  // 全免疫
+            return X * 0.9;
+        } else if (X < 200) {
+            return X * 0.85;
         } else {
-            return X * 0.75;  // 如果前面都不匹配
+            return X * 0.8;
         }
     }
 });

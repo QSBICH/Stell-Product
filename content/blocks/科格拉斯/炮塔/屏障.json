@@ -1,5 +1,6 @@
 {
     "type": "ItemTurret",
+   "rotateSpeed": 8,
     "name": "屏障",
     "health": 2050,
     "armor": 22,
@@ -33,7 +34,6 @@
     "xRand": 1,
     "ammoUseEffect": "casing2Double",
     "inaccuracy": 8,
-    "rotateSpeed": 12,
     "shake": 1,
     "ammoTypes": {
         "原版拓展-金刚石": {

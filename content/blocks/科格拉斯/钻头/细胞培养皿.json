@@ -21,8 +21,10 @@
 		]
 	},
 	"requirements": [
-		"原版拓展-钢铁/70",
-		"原版拓展-零件/50"
+		"钢铁/70",
+		"零件/50",
+                                  "红宝石/40",
+                                  "锂/10"
 	],
 	"consumes": {
 		"power": 6,
@@ -37,13 +39,14 @@
 	"outputItem": "原版拓展-细胞/2",
 	"boostScale": 0.445,
 	"attribute": "细胞",
-	//"type": "AttributeCrafter",
 	"category": "production",
 	"research": {
 		"parent": "原版拓展-氧气浓缩厂",
 		"requirements": [
-            "原版拓展-钢铁/700",
-            "原版拓展-零件/100"
+            "钢铁/700",
+            "零件/500",
+            "红宝石/400",
+            "锂/100"
         ],
 		"objectives": [
 			{

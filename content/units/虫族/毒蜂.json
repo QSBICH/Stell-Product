@@ -1,0 +1,46 @@
+{
+                 "name": "毒蜂",
+	"flying":true,
+                 "range": 140,
+	"speed": 5,
+	"targetAir": true,
+	"circleTarget": true,
+	"hitSize": 8,
+	"health": 260,
+                 "trailLength": 12,
+                 "trailWidth": 2.5,
+                 "trailColor": "45ff45",
+                 "armor": 5,
+	"ammoType": "pyratite",
+	"ammoCapacity": 80,
+	"weapons":[
+		{
+			"x":0,
+			"y":2,
+			"shootY":3.75,
+			"reload":8,
+                                                   "shots":6,
+                                                   "shotDelay":3,
+			"mirror":false,
+			"reload":40,
+			"shake":0,
+			//屏幕摇晃
+			"shootSound": "shootDuo",
+			"rotate":false,
+			"top":false,
+			"bullet": {
+				"type": "BasicBulletType",
+				"damage":30,
+				"width":8,
+				//子弹宽度
+				"height":12,
+				//子弹长度
+				"lifetime":30,
+				//子弹存在时间
+				"speed":5,
+				//子弹飞行速度
+				"shootEffect": "shootSmallSmoke"
+			}
+		}
+	]
+}

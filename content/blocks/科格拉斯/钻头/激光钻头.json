@@ -1,10 +1,10 @@
 {
-    "type": "Drill",
     "name": "激光钻头",
     "description": "利用钢铁和复杂的机械结构，并搭配上激光技术，能够做到更高的效率!",
     "details": "激光切割术 chua chua chua",
     "size": 3,
-    "health": 800,
+    "armor": 16,
+    "health": 2080,
     "itemCapacity": 20,
     "liquidCapacity": 20,
     "tier": 5,
@@ -21,16 +21,17 @@
         }
     },
     "requirements": [
-        "原版拓展-钢钛合金/50"
+        "钢钛合金/50",
+        "金/30",
         "红宝石/30",
-        "零件/20",
+        "零件/20"
         
     ],
     "category": "production",
     "research": {
-        "parent": "战线基地",
+        "parent": "钢铁钻头",
         "objectives": [
-            "原版拓展-激光技术"
+            "激光技术"
         ]
     }
 }

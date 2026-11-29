@@ -1,28 +1,34 @@
 {
-	"type":"SolidPump",
 	"name":"高效抽水机",
 	"description": "采取地下的水。",
 	"size":2,
 	"consumes":{
-	"power":0.2
+	"power":0.25
 	}
 		"hasPower": false,
 		"hasLiquid":true,
-	"health":400,
+	"health":800,
+                 "armor": 10,
 	"pumpAmount":0.5,//每帧泵量
 	"baseEfficiency": 1.5,//基础效率
 	"result":"water",//所泵液体
 	"rotateSpeed":10,//贴图转速
 	"attribute":"water",//地形加成
-	"liquidCapacity":50,
+	"liquidCapacity":150,
 	"requirements": [
-	"原版拓展-钻石/30"
+	"钻石/50",
+                 "零件/30",
+                 "红宝石/20",
+                 "钢铁/10"
 		],
 	"category": "production",
 	"research": {
-	"parent": "原版拓展-铁钻头"//科技树前置
-			"requirements":[
-		"原版拓展-钻石/150",
+	"parent": "钢铁钻头"//科技树前置
+			"requirements":[	
+	             "钻石/250",
+                              "零件/150",
+                              "红宝石/100",
+                              "钢铁/50"
 		]
 		},
 }

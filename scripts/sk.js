@@ -7,7 +7,7 @@ const 分解 = extend(StatusEffect, "分解", {});
 const 处决 = extend(StatusEffect, "处决", {
     update(u, e) {
         this.super$update(u, e);
-        if (u.health / u.maxHealth < 0.25) {
+        if (u.health / u.maxHealth < 0.03) {
             u.killed();
         }
     }

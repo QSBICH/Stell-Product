@@ -1,5 +1,4 @@
 {
-	"type":"SolidPump",
 	"name":"沙子钻机",
 	"description": "采取地下的沙子水。",
 	"size":2,
@@ -8,7 +7,8 @@
 	}
 		"hasPower": false,
 		"hasLiquid":true,
-	"health":400,
+	"health":580,
+                 "armor": 6,
 	"pumpAmount":0.2,//每帧泵量
 	"baseEfficiency": 1,//基础效率
 	"result":"沙子水",//所泵液体
@@ -16,13 +16,17 @@
 	"attribute":"沙子水",//地形加成
 	"liquidCapacity":15,
 	"requirements": [
-	"原版拓展-钢铁/15"
+	"钢铁/15",
+                 "红宝石/10",
+                 "零件/5"
 		],
 	"category": "production",
 	"research": {
-	"parent": "原版拓展-铁钻头"//科技树前置
+	"parent": "铁钻头"//科技树前置
 			"requirements":[
-		"原版拓展-钢铁/150",
+		"钢铁/150",
+                                  "红宝石/100",
+                                  "零件/50"
 		]
 		},
 }

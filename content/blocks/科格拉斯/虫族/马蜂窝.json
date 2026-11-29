@@ -1,0 +1,18 @@
+{
+    "name": "马蜂窝",
+    "description": "马蜂窝",
+    "details": "马蜂窝",
+    "health": 600,
+    "size": 2,
+    "alwaysReplace": true,
+    "solid": true,
+    "baseExplosiveness": 0,
+    "breakSound": "boom",
+   "requirements": [
+        "原版拓展-钢铁/160",
+        "原版拓展-零件/75",
+        "原版拓展-硅/60",
+        "原版拓展-钻石/45",
+        "原版拓展-红宝石/20" 
+    ]
+}

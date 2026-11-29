@@ -36,6 +36,7 @@ sS.planetGrid(微利德, 3);//行星网格数量10*3^n+2
 	},
 });
 微利德.hasAtmosphere = true;
+微利德.minZoom = 0.5;
 微利德.prebuildBase = false
 微利德.atmosphereColor = Color.valueOf("#3735b4");
 微利德.atmosphereRadIn = 1;//大气层内半径

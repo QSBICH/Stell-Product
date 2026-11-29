@@ -1,37 +1,39 @@
 {
-	"type":"SolidPump",
 	"name":"石油钻井",
 	"description": "采取地下的石油。",
 	"size":3,
 	"consumes": {
 		"power": 4,
 		"items": [
-			"原版拓展-沙子/2"
+			"沙子/2"
 		],
 		"liquid": "water/0.025"
 	},
 		"hasPower": true,
                                   "hasItems": true
 		"hasLiquid":true,
-	"health":400,
+	"health":900,
+                 "armor": 14,
 	"pumpAmount":0.5,//每帧泵量
 	"baseEfficiency": 1,//基础效率
 	"result":"石油",//所泵液体
 	"rotateSpeed":0.5,//贴图转速
 	"attribute":"石油",//地形加成
-	"liquidCapacity":50,
+	"liquidCapacity":150,
 	"requirements": [
             "钢铁/150",
             "红宝石/100",
-            "零件/100",
+            "零件/80",
             "钻石/20"
         ],
 	"category": "production",
 	"research": {
-		"parent": "原版拓展-钢铁钻头",
+		"parent": "钢铁钻头",
 		"requirements": [
-            "原版拓展-钢铁/1500",
-            "原版拓展-零件/1000"
+            "钢铁/1500",
+            "红宝石/1000",
+            "零件/800",
+            "钻石/200"
         ],
 		"objectives": [
 			{
