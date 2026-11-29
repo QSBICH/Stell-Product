@@ -97,9 +97,10 @@
             "amount": 35
         }
     ],
-    "category": "turret",
-    "parent": "铝钻头",
-    "researchRequirements": [
-        "铝土矿/50"
-    ]
+    "category": "turret","research": {
+		"parent": "铝钻头",
+		"requirements": [
+            "铝土矿/50",
+        ]
+},
 }

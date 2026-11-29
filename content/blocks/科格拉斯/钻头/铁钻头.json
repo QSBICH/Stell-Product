@@ -25,7 +25,7 @@
         "铁矿/12"
     ],
     "category": "production",
-    research": {
+    "research": {
 	"parent": "原版拓展-铁传送带"//科技树前置
 			"requirements":[	
 	             "铁矿/12"

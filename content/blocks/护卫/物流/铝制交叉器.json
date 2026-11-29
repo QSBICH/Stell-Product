@@ -10,8 +10,11 @@
     {"item": "原版拓展-铝土矿", "amount": 2}
   ],
   "category": "distribution",
-  "parent": "铝传送带",
-  "researchRequirements": [
-    "铝土矿/20"
-  ]
+  
+    "research": {
+		"parent": "铝传送带",
+		"requirements": [
+            "铝土矿/20",
+        ]
+},
 }

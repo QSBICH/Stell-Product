@@ -13,8 +13,10 @@
     "铝土矿/20"
   ],
   "category": "distribution",
-  "parent": "铝传送带",
-  "researchRequirements": [
-    "铝土矿/50"
-  ]
+    "research": {
+		"parent": "铝传送带",
+		"requirements": [
+            "铝土矿/50",
+        ]
+},
 }

@@ -10,8 +10,10 @@
     {"item": "原版拓展-铝土矿", "amount": 2}
   ],
   "category": "distribution",
-  "parent": "铝制交叉器",
-  "researchRequirements": [
-    "铝土矿/20"
-  ]
+    "research": {
+		"parent": "铝制交叉器",
+		"requirements": [
+            "铝土矿/20",
+        ]
+},
 }
