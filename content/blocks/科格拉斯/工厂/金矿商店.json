@@ -15,7 +15,7 @@
             }
         ]
     },
-    "itemCapacity":70,
+    "itemCapacity":200,
     "hasItems":true,
     "health":12000,
     "description":"很全能",

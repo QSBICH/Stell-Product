@@ -5,29 +5,9 @@
 	"targetAir": true,
 	"circleTarget": true,
 	"hitSize": 6,
-	"health": 80,
+	"health": 160,
 	"ammoType": "pyratite",
 	"ammoCapacity": 80,
-	"abilities": [
-		{
-			"type": "StatusFieldAbility",
-			"duration": 150,
-			"reload": 600,
-			"range": 8,
-			"applyEffect": "none",
-			"activeEffect": {
-				"type": "WaveEffect",
-				"lifetime": 1,
-				"sizeFrom": 8,
-				"sizeTo": 40,
-				"strokeFrom": 2,
-				"strokeTo": 0,
-				"colorFrom": "FFFFFF",
-				"colorTo": "FFFFFF"
-			},
-			"effect": "原版拓展-奇袭"
-		}
-	],
 	"weapons": [
 		{
 			"name": "炸药1",

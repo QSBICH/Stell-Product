@@ -59,6 +59,36 @@ const 金矿商店 = library.MultiCrafter(GenericCrafter, GenericCrafter.Generic
         },
         craftTime: 180
     },
+    
+    {
+        input: {
+        items: ["原版拓展-金/120"],
+        },
+        output: {
+            items: ["原版拓展-铀矿III/10"]
+        },
+        craftTime: 180
+    },
+    
+    {
+        input: {
+        items: ["原版拓展-金/160"],
+        },
+        output: {
+            items: ["原版拓展-铀矿II/10"]
+        },
+        craftTime: 180
+    },
+    
+    {
+        input: {
+        items: ["原版拓展-金/200"],
+        },
+        output: {
+            items: ["原版拓展-铀矿I/10"]
+        },
+        craftTime: 180
+    },
     {
         input: {
             items: ["原版拓展-金/12"],

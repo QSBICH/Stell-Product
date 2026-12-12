@@ -22,3 +22,4 @@ function newUnit(name, unitType) {
 // AAA常规单位批量创建
 // ==========================================
 newUnit("蚁后", LegsUnit);
+newUnit("工蚁", LegsUnit);

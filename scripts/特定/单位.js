@@ -37,7 +37,6 @@ newUnit("剿灭", MechUnit);
 newUnit("清算", MechUnit);
 newUnit("巡飞者", UnitEntity);
 newUnit("组装无人机", UnitEntity);
-newUnit("蜉蝣", UnitEntity);
 newUnit("飞船", UnitEntity);
 newUnit("投掷", UnitEntity);
 newUnit("死命", UnitEntity);

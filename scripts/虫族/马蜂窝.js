@@ -5,22 +5,22 @@ const 马蜂窝 = extend(Wall, "马蜂窝", {});
     n: 0,
     updateTile(){
         this.super$updateTile();
-        this.n += 1;
-        // 每1800帧生成1只星辉
-        if(this.n >= 1800){
+        // 按游戏时间累计，30秒生成1只星辉
+        this.n += Time.delta;
+        if(this.n >= 60 * 30){
             UnitTypes.flare.spawn(this.team, this.x, this.y);
-            this.n = 0;
+            this.n -= 60 * 30;
         }
     },
     handleDamage(X){
-    // 每次受击生成1只星辉
-    UnitTypes.flare.spawn(this.team, this.x, this.y);
-    if (X > 600) {
-        return 599;
-    } else {
-        return X * 0.5;
-    }
-},
+        // 每次受击生成1只星辉
+        UnitTypes.flare.spawn(this.team, this.x, this.y);
+        if(X > 600){
+            return 599;
+        } else {
+            return X * 0.5;
+        }
+    },
     onDestroyed(){
         // 死亡时生成3只星辉
         for(var i = 0; i < 3; i++){
@@ -30,12 +30,11 @@ const 马蜂窝 = extend(Wall, "马蜂窝", {});
     },
     write(write){
         this.super$write(write);
-        write.i(this.n);
+        write.f(this.n);
     },
     read(read, revision){
         this.super$read(read, revision);
-        this.n = read.i();
+        this.n = read.f();
     }
 });
-
 exports.马蜂窝 = 马蜂窝;

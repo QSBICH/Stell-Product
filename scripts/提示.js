@@ -46,6 +46,8 @@ Events.on(EventType.ClientLoadEvent, cons(e => {
             "[red]钢铁工业[beta]2.5v4\n\n关于本mod\n" +
             "[red]mod还在制作期,还会有很多问题\n" +
             "可以跟作者反馈,[green]\n\n\n" +
+            "[red]由于未知原因游玩存在虫族\n" +
+            "[red]的地图请不要在敌人没有杀\n干净时退出否则会存档报错\n" +
             "[gold]由于未知原因带资源默认\n" +
             "会带铅和铜,发射核心时需要\n" +
             "点击核心图标以恢复正常.\n" +
